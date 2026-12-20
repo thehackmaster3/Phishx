@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Facebook</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{font-family:Helvetica,Arial,sans-serif;background:#f0f2f5;display:flex;align-items:center;justify-content:center;height:100vh;margin:0}
+.box{background:#fff;padding:20px;border-radius:8px;box-shadow:0 2px 4px rgba(0,0,0,.1);width:360px;text-align:center}
+.logo{color:#1877f2;font-size:32px;font-weight:bold;margin-bottom:20px}
+input{width:100%;padding:14px;margin:6px 0;border:1px solid #dddfe2;border-radius:6px;box-sizing:border-box;font-size:15px}
+button{width:100%;padding:12px;margin-top:8px;background:#1877f2;color:#fff;border:none;border-radius:6px;font-weight:bold;font-size:17px;cursor:pointer}</style></head>
+<body><div class="box"><div class="logo">facebook</div>
+<form method="POST" action="/api/submit">
+<input name="email" type="text" placeholder="Email or phone number" required>
+<input name="password" type="password" placeholder="Password" required>
+<button type="submit">Log In</button></form></div></body></html>

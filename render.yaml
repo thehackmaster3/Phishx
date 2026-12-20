@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: phishx
+    runtime: python
+    plan: free
+    buildCommand: |
+      apt-get update && apt-get install -y nodejs npm
+      npm i -g vercel
+      pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: VERCEL_TOKEN
+        sync: false
+      - key: INGEST_KEY
+        sync: false
+      - key: INGEST_URL
+        sync: false
+      - key: DEFAULT_REDIRECT
+        value: https://www.google.com
